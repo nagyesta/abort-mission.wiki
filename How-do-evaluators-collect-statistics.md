@@ -38,4 +38,4 @@ This is a very interesting topic. When you start wondering about this question, 
 
 ![Evaluation filtering logic in case of abort decisions](https://github.com/nagyesta/abort-mission/blob/wiki_assets/.github/assets/Evaluator_filtering_on_abort.png?raw=true)
 
-In case you started to think about ways how this will mess up the stats, you are not alone. You can read more about the calculations on our dedicated page here.
+In case you started to think about ways how this will mess up the stats, you are not alone. You can read more about the calculations on our dedicated page [here](https://github.com/nagyesta/abort-mission/wiki/How-will-evaluators-decide-when-we-need-to-abort).
