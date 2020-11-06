@@ -1,3 +1,21 @@
 ![Abort-Mission](https://github.com/nagyesta/abort-mission/raw/main/.github/assets/Abort-Mission-logo_export_transparent_640.png)
 
-Welcome to the wiki!
+## Welcome to the wiki!
+
+## Are you looking for a quick start?
+
+Check out the brief description in the main repo
+
+* [In general](https://github.com/nagyesta/abort-mission/blob/main/README.md)
+* [Core elements](https://github.com/nagyesta/abort-mission/blob/main/mission-control/README.md)
+* Boosters
+    * [JUnit Jupiter](https://github.com/nagyesta/abort-mission/blob/main/boosters/booster-junit-jupiter/README.md)
+    * [Junit 4](https://github.com/nagyesta/abort-mission/blob/main/boosters/booster-junit4/README.md)
+
+## Deep dive topics
+
+* [Configuration strategies and their consequences](https://github.com/nagyesta/abort-mission/wiki/Configuration-strategies-and-their-consequences)
+* [How countdown abort evaluation works?](https://github.com/nagyesta/abort-mission/wiki/How-countdown-abort-evaluation-works)
+* [How do evaluators collect statistics?](https://github.com/nagyesta/abort-mission/wiki/How-do-evaluators-collect-statistics)
+* [How will evaluators decide when we need to abort?](https://github.com/nagyesta/abort-mission/wiki/How-will-evaluators-decide-when-we-need-to-abort)
+* [Test framework integration overview](https://github.com/nagyesta/abort-mission/wiki/Test-framework-integration-overview)
