@@ -24,8 +24,28 @@ When you want to stop testing after the first few failures and your tests are ve
 ❌ Prediction is flawed as it cannot find out why the tests are failing (each test is just one increment on a counter)  
 ❌ Missed opportunities
 
-## 
+## All-in
 
 ### Configuration
 
+Augment your tests with as much very specific matchers as you can think of. Define all your dependencies on at least the test class level but feel free to clarify on methods if needed. If a test can use a dependency that might fail, we need to know that dependency by name!
+
+Prefer using compound matchers that are only matching the tests which are really form the same category and avoid unnecessary abort decisions by too generic matcher definitions.
+
 ### Use case
+
+This setup is for those who have lots of dependencies and lots of tests, most of which showing different behavior in smaller groups.
+
+### Pros
+
+✔️ Test decisions will have a lot of data  
+✔️ You can define different thresholds for each test group  
+✔️ No missed opportunities  
+✔️ All test groups will have an opportunity to pass
+
+### Cons
+
+❌ Needs quite a lot of effort  
+❌ ROI is questionable  
+❌ Time spent on failing tests remains high
+
