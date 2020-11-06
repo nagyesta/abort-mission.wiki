@@ -49,3 +49,34 @@ This setup is for those who have lots of dependencies and lots of tests, most of
 ❌ ROI is questionable  
 ❌ Time spent on failing tests remains high
 
+## Balanced
+
+### Configuration
+
+Identify the most tests with the most potential:
+
+* The ones taking longer to setup and are repeated
+* The tests which are parameterized and fail slowly
+* The cases which tend to use unreliable external dependencies (e.g Database, Selenium Grid, anything used over the network etc.)
+
+Mark the dependencies which can cause the most issues, the most pointless repetition or the largest amount of throw-away effort spent on test setup.
+
+Configure one evaluator per dependency (preferably only matching when that dependency is used).
+
+### Use case
+
+Can be ideal when the number of dependencies is low, for example:
+
+1. Testing a microservice depending on 1-3 others
+2. End-to-end UI tests are running on a small number of well separated features/pages
+
+### Pros
+
+✔️ The most impact for minimal effort  
+✔️ Easy to configure and maintain  
+✔️ You might be able to reuse already existing test categories as separation sticks to the features
+
+### Cons
+
+❌ Needs the right kind of service/app to work well  
+❌ Can leave some performance on the table
