@@ -5,7 +5,9 @@ In order to use Abort-Mission properly, you need to understand how instance post
 The first example we will look at the case when we had no successful test instance post-processing executions until the time we reached the burn-in threshold we have set (1 in this case to make it simple). In this case, Abort-Mission will conclude that the test configuration is so wrong, that
 this test has no chance whatsoever, therefore it will just skip it as the diagram shows below.
 
-![State changes for always failing instance post-processing](https://github.com/nagyesta/abort-mission/blob/wiki_assets/.github/assets/State_transform_countdown_failure.png?raw=true)
+![Updated with v2.0.0](https://img.shields.io/badge/Updated%20with-2.0.0-blue)
+
+![State changes for always failing instance post-processing](https://github.com/nagyesta/abort-mission/blob/wiki_assets/.github/assets/State_transform_countdown_failure_v2xx.png?raw=true)
 
 Because of the low burn-in, the evaluator becomes very trigger-happy, if the first test fails, the rest won't even have a chance. At the same time, if the first test passes post-processing successfully, the countdown abort will know that there is hope and no matter how many tests fail during post-processing, the test runs will only get aborted if the mission failure threshold is reached.
 
@@ -15,7 +17,9 @@ As you can see, this can turn the preparation of the first test run into a coin-
 
 In the next example, we have decided that a larger threshold (for example 3) should be used for burn-in and we got lucky at the same time, as the first test managed to pass post-processing and only failed during the test method as the diagram shows below:
 
-![State changes for occasionally failing instance post-processing](https://github.com/nagyesta/abort-mission/blob/wiki_assets/.github/assets/State_transform_occasional_countdown_failure.png?raw=true)
+![Updated with v2.0.0](https://img.shields.io/badge/Updated%20with-2.0.0-blue)
+
+![State changes for occasionally failing instance post-processing](https://github.com/nagyesta/abort-mission/blob/wiki_assets/.github/assets/State_transform_occasional_countdown_failure_v2xx.png?raw=true)
 
 Due to the above mentioned factors, when our second test fails during post-processing, we are both confident that the context is not failing all the time, as it was working before, and the burn-in is still in progress so we decide to go forward and fail spectacularly.
 
