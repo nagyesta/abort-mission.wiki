@@ -26,4 +26,4 @@ Check out the brief description in the main repo
 
 ## Case studies
 
-* [Yippe-Ki-JSON](https://github.com/nagyesta/abort-mission/wiki/Case-study:-Yippee-Ki-JSON)
+* [Yippee-Ki-JSON](https://github.com/nagyesta/abort-mission/wiki/Case-study:-Yippee-Ki-JSON)
