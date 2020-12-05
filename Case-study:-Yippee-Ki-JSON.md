@@ -28,7 +28,7 @@ I have integrated Abort-Mission, configuring a low burn-in for a single matcher 
 
 ## The methodology
 
-I have made a single mistake in my configuration, this time on purpose 😃, then executed the tests with the turned-off aborts (changing both evaluators to report-only), the rerun it after I restored the strict config I mentioned above.
+I have made a single mistake in my configuration, this time on purpose 😃, then executed the tests with the turned-off aborts (changing both evaluators to report-only), then rerun it after I restored the strict config I mentioned above.
 
 ## The results
 
