@@ -23,3 +23,7 @@ Check out the brief description in the main repo
 * [How will evaluators decide when we need to abort?](https://github.com/nagyesta/abort-mission/wiki/How-will-evaluators-decide-when-we-need-to-abort)
 * [Test framework integration overview](https://github.com/nagyesta/abort-mission/wiki/Test-framework-integration-overview)
 * [Flight Evaluation Report explained](https://github.com/nagyesta/abort-mission/wiki/Flight-Evaluation-Report-explained)
+
+## Case studies
+
+* [Yippe-Ki-JSON](https://github.com/nagyesta/abort-mission/wiki/Case-study:-Yippee-Ki-JSON)
