@@ -15,6 +15,9 @@ Check out the brief description in the main repo
 * Mission Report
     * [Flight Evaluation Report](https://github.com/nagyesta/abort-mission/blob/main/mission-report/flight-evaluation-report/README.md)
 
+* Build tools
+    * [Abort-Mission Maven plugin](https://github.com/nagyesta/abort-mission-maven-plugin/blob/main/README.md)
+
 ## Deep dive topics
 
 * [Configuration strategies and their consequences](https://github.com/nagyesta/abort-mission/wiki/Configuration-strategies-and-their-consequences)
