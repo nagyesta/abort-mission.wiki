@@ -16,6 +16,7 @@ Check out the brief description in the main repo
     * [Flight Evaluation Report](https://github.com/nagyesta/abort-mission/blob/main/mission-report/flight-evaluation-report/README.md)
 
 * Build tools
+    * [Abort-Mission Gradle plugin](https://github.com/nagyesta/abort-mission-gradle-plugin/blob/main/README.md)
     * [Abort-Mission Maven plugin](https://github.com/nagyesta/abort-mission-maven-plugin/blob/main/README.md)
 
 ## Deep dive topics
