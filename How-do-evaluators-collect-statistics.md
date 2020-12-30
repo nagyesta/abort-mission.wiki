@@ -36,6 +36,8 @@ The situation is different in case of the composite matchers before test instanc
 
 This is a very interesting topic. When you start wondering about this question, you have probably considered adding fine-grain configuration which is defining all of the dependencies on their own. No need to worry at all, even if your test will match multiple evaluators, only those will be marked as aborted which are already making abort decisions on their own. This is illustrated on the diagram below.
 
+![Since v2.0.0](https://img.shields.io/badge/Since-2.0.0-blue)
+
 ![Evaluation filtering logic in case of abort decisions](https://github.com/nagyesta/abort-mission/blob/wiki_assets/.github/assets/Evaluator_filtering_on_abort.png?raw=true)
 
 In case you started to think about ways how this will mess up the stats, you are not alone. You can read more about the calculations on our dedicated page [here](https://github.com/nagyesta/abort-mission/wiki/How-will-evaluators-decide-when-we-need-to-abort).
