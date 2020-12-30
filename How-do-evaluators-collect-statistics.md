@@ -5,12 +5,14 @@ To understand how evaluators will behave in certain scenarios, we need to unders
 ### What kind of options do we have to configure our matchers?
 
 * Test class name/package based matching
+* Feature file URI or Gherkin scenario name ![Since v2.4.0](https://img.shields.io/badge/Since-2.4.0-blue)
 * Annotation
    * on the test class
    * on the test method
 * System property based matching
 * Environment variable based matching
 * A composite of these using one or more logical operators (`and`, `or`, `not` operators supported)
+* Custom matchers can be added easily using the `CUSTOM` type provided. Please see [this example](https://github.com/nagyesta/abort-mission/blob/main/boosters/booster-cucumber-jvm/src/main/java/com/github/nagyesta/abortmission/booster/cucumber/matcher/ScenarioNameMatcher.java). ![Since v2.4.0](https://img.shields.io/badge/Since-2.4.0-blue)
 
 ### When are we looking for the matching evaluators
 
