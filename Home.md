@@ -34,3 +34,7 @@ Check out the brief description in the main repo
 ## Case studies
 
 * [Yippee-Ki-JSON](https://github.com/nagyesta/abort-mission/wiki/Case-study:-Yippee-Ki-JSON)
+
+## Presentations
+
+* [Fail fast @ Java Lounge of EPAM Debrecen Java Community](https://community-z.com/events/fail-fast)
