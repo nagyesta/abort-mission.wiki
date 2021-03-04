@@ -41,7 +41,7 @@ Given all these, if you decided to take it easy and only go for 2-3 threads, you
 
 ## What will work in Abort-Mission?
 
-Abort-Mission is unfortunately a shared resource used and changed by test class and method executions all over the place. I imagine it is not a great look, lucky for us, there is a silver lining. even though Abort-Mission context is shared between tests and is written quite heavily, there are ways to mitigate this issue.
+Abort-Mission is unfortunately a shared resource used and changed by test class and method executions all over the place. I imagine it is not a great look, lucky for us, there is a silver lining. Even though Abort-Mission context is shared between tests and is written quite heavily, there are ways to mitigate this issue.
 
 For example, you can use multiple named contexts if needed, this way, your tests don't need to access the same resource. Furthermore, this limitation was seen early in the planning phase, therefore thread safety is handled as mission-critical. We are using thread based resources both in Jupiter and TestNG and the core parts are using components which are capable of handling the challenges coming from these multi-threaded use cases.
 
