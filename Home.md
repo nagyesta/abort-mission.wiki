@@ -15,6 +15,10 @@ Check out the brief description in the main repo
     * [Cucumber JVM](https://github.com/nagyesta/abort-mission/blob/main/boosters/booster-cucumber-jvm/README.md)
 * Mission Report
     * [Flight Evaluation Report](https://github.com/nagyesta/abort-mission/blob/main/mission-report/flight-evaluation-report/README.md)
+* Strongback
+    * [Strongback Base](https://github.com/nagyesta/abort-mission/blob/main/strongback/strongback-base/README.md)
+    * [Strongback H2 Supplier](https://github.com/nagyesta/abort-mission/blob/main/strongback/strongback-h2-supplier/README.md)
+    * [Strongback RMI Supplier](https://github.com/nagyesta/abort-mission/blob/main/strongback/strongback-rmi-supplier/README.md)
 
 * Build tools
     * [Abort-Mission Gradle plugin](https://github.com/nagyesta/abort-mission-gradle-plugin/blob/main/README.md)
