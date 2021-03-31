@@ -33,7 +33,7 @@ Check out the brief description in the main repo
 * [Test framework integration overview](https://github.com/nagyesta/abort-mission/wiki/Test-framework-integration-overview)
 * [Flight Evaluation Report explained](https://github.com/nagyesta/abort-mission/wiki/Flight-Evaluation-Report-explained)
 * [Parallel test execution and test isolation](https://github.com/nagyesta/abort-mission/wiki/Parallel-test-execution-and-test-isolation)
-  * [Do you need a Strongback?](https://github.com/nagyesta/abort-mission/wiki/Do-you-need-a-Strongback?)
+  * [Do you need a Strongback?](https://github.com/nagyesta/abort-mission/wiki/Do-you-need-a-Strongback)
 * [Motivations to abort failing tests](https://github.com/nagyesta/abort-mission/wiki/Motivations-to-abort-failing-tests)
 
 ## Case studies
