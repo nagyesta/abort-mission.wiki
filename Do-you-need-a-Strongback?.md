@@ -6,17 +6,17 @@ Great question! Maybe, it depends. I think we need to answer a different questio
 
 Of course we are talking about JVM forks and Abort-Mission Boosters, but sadly the outcome would be similar. As discussed in the [Parallel test execution and test isolation](https://github.com/nagyesta/abort-mission/wiki/Parallel-test-execution-and-test-isolation) post, Abort-Mission has a few limitations, when it comes to multiple JVMs or multiple test suites. The root cause of this is the static access to the singleton context objects and the suboptimal binding of the reporting call which dumps all of the telemetry into a JSON when the test suite execution completed.
 
-Lucky for us, this was only true for the early versions of Abort-Mission since `v2.6.0` introduced the concept of the Strongbacks.
+Lucky for us, this was only true for the early versions of Abort-Mission, since `v2.6.0` introduced the concept of the Strongbacks.
 
 ## What is a Strongback?
 
 ![Booster with a Strongback](https://raw.githubusercontent.com/nagyesta/abort-mission/wiki_assets/.github/assets/rocket_with_strongback.png)
 
-In reality, it would be the support structure to the left. For Abort-Mission, the concept is similar, it is something that gives extra support to our Boosters. The first few implementations are all focusing on the JVM fork problem (because it clearly looks more workable with the first image), but it should not be limited to this. It can be more or less anything you need to set up (erect) at the beginning of the launch and tear down (retract) when the launch is completed.
+In reality, it would be the support structure to the left. For Abort-Mission, the concept is similar, it is something that gives extra support to our Boosters. The first few implementations are all focusing on the JVM fork problem (because it clearly looks more workable this way, than in case of the first image), but it should not be limited to this. It can be more or less anything you need to set up (erect) at the beginning of the launch and tear down (retract) when the launch is completed.
 
 ### Stongback H2/RMI Supplier
 
-These components are starting up an external service for telemetry collection and reporting purposes. They both come in two parts. One that is the actual Strongback process, started and stopped by the Gradle plugin automatically (when using `v2.0.0` or later plugin), and the small collector component that will know how to connect the dots. This collector replaces the built-in statistics collector and makes sure to write and read through the JDBC or RMI connection with the Strongback process.
+These components are starting up an external service for telemetry collection and reporting purposes. They both come in two parts. One that is the actual Strongback process, started and stopped by the Gradle plugin automatically (when using `v2.0.0` or later plugin), the other is the collector class that will know how to connect the dots. This collector replaces the built-in statistics collector and makes sure to write and read through the JDBC or RMI connection with the Strongback process.
 
 Both of them get the job done, but there are some differences you might need to consider:
 - If you want the best performance, RMI is 4-5 times faster among the two
