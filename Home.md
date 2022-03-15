@@ -42,4 +42,4 @@ Check out the brief description in the main repo
 
 ## Presentations
 
-* [Fail fast @ Java Lounge of EPAM Debrecen Java Community](https://community-z.com/events/fail-fast)
+* [Fail fast @ Java Lounge of EPAM Debrecen Java Community](https://wearecommunity.io/events/fail-fast)
