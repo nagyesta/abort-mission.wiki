@@ -1,5 +1,3 @@
-> WORK IN PROGRESS, please come back later
-
 The 4.x.x release added a new level of detail in the telemetry data collected during test execution. Thanks to these enhancements, the report can contain the following details about each run:
 
 - launchId - A unique identifier of each launch
