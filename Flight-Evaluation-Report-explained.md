@@ -84,8 +84,15 @@ Additionally, each countdown/mission row contains additional information when ex
 - End time - The end of the last execution of a matching run
 - Relevant matchers - Lists all of the matchers which were used/matched during the execution of the test class/method it belongs to
 
-## An example with the test data
+The execution overview has two modes. By default it is only displaying information about the rows which were not filtered out. This may be less informative at times, therefore you can switch to the alternative view which is displaying full information about the class/feature by ignoring the filtering criteria.
 
-![Since v2.1.0](https://img.shields.io/badge/Since-2.1.0-blue)
+In addition to the information provided, the execution overview has an important role in convenient exclusion of certain runs. Please notice the related links in the section.
 
-![Flight evaluation report example](https://github.com/nagyesta/abort-mission/raw/wiki_assets/.github/assets/example-abort-mission-report.png) 
+### Event log
+
+The next section is the event log. As you will see on the next picture, it is responsible for displaying information in chronological order. Each row (or row group) represents a millisecond where something happened during execution. This time information is saved into the first column, followed by an illustration showing the activity of each testing thread, then followed by the relevant messages detailing what happened at that moment.
+
+![Flight evaluation report - Event log](https://github.com/nagyesta/abort-mission/blob/wiki_assets/.github/assets/flight-evaluation-report/abort-mission-class-report-execution-overview-Event-log.png?raw=true)
+
+Each thread lifeline and log entry is clickable. Clicking them will highlight the start and end entries as well as the relevant thread lifeline.
+The thread lifelines are color-coded based on their stage and outcome. The base colors are the same as in case of the execution overview section. Countdowns are using darker shades of the colors compared to missions.
