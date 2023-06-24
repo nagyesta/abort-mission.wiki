@@ -96,3 +96,9 @@ The next section is the event log. As you will see on the next picture, it is re
 
 Each thread lifeline and log entry is clickable. Clicking them will highlight the start and end entries as well as the relevant thread lifeline.
 The thread lifelines are color-coded based on their stage and outcome. The base colors are the same as in case of the execution overview section. Countdowns are using darker shades of the colors compared to missions.
+
+In case time based filtering is active, the end after and start before boundaries are displayed using prominent blue lines as seen in the example below:
+
+![Flight evaluation report - Event log time boundaries](https://github.com/nagyesta/abort-mission/blob/wiki_assets/.github/assets/flight-evaluation-report/abort-mission-class-report-execution-overview-Filtered-event-log.png?raw=true)
+
+Please note, that some items which start or end outside of the boundary can be displayed as well (as long as they had an active execution lifeline during  any moment in the boundary).
