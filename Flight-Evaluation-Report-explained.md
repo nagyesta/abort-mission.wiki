@@ -40,38 +40,49 @@ The report can be split into smaller sections. Please see these on the following
 
 When filtering is active (i.e. filter rules were added using the filter inputs), a few rows appear right below the filter inputs. These indicate what the current filter criteria are and how they affect the rest of the report. This looks like the items on the picture below.
 
-![Flight evaluation report](https://github.com/nagyesta/abort-mission/blob/wiki_assets/.github/assets/flight-evaluation-report/abort-mission-class-report-execution-overview-Filtering-controls.png?raw=true)
+![Flight evaluation report - Filtering](https://github.com/nagyesta/abort-mission/blob/wiki_assets/.github/assets/flight-evaluation-report/abort-mission-class-report-execution-overview-Filtering-controls.png?raw=true)
 
 As indicated on the picture, this section has 3 important groups:
 
 1. Time based filtering boundaries - Showing which timestamps are used of ```end after``` or ```start before``` filtering criteria. These are evaluated as follows:
     1. The end after timestamp means, that only those runs will be kept, which completed their execution after the given moment. Despite the name, this is practically the starting boundary of the log records due to the semantics (if a run ends before the timestamp, it is filtered out).
     2. The start before timestamp means, that only those runs will be kept, which began their execution before the given moment. Same as before, this is practically the ending boundary of the log records due to the semantics (if a run starts after the timestamp, it is filtered out).
+2. Inclusion criteria - Defines which classes/features, methods/scenarios, matchers, threads, results, stages should be included in the event log. An event is included if there are no inclusion criteria, or if any of the criteria are matching the event.
+3. Exclusion criteria - Further refines the result set of the inclusion by removing selected matching events. A previously included event is excluded if any of the exclusion criteria match to the event in question.
 
-| Section name                           | Description                                                                                                         |
-| -------------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
-| Header                                 | Contains the logo and the name of the report. |
-| Header                                 | Contains timing related information, like when did the first countdown start and when did the last test complete    |
-| Class view - collapsed                 | Contains only the vital summary of a class                                                                          |
-| Class view - expanded                  | Contains detailed information about a class                                                                         |
-| Class name                             | The name of an individual test class. Can be used to collapse/expand the class view                                 |
-| Relevant matchers                      | Lists all of the matchers which were used/matched during the execution of the test class/method it belongs to       |
-| Class summary                          | Shows the class level summary when the class view is expanded                                                       |
-| Method name                            | The name of a single test method, can be used to show/hide additional information about the relevant matchers       |       
-| Method stats                           | Contains aggregated statistics about all of the execution attempts for a given test method                          |
-| Post-processing stats                  | Contains aggregated statistics about all post-processing attempts related to a given class                          |
-| Execution count                        | The number of times countdown or mission executions happened in the scope of the entry represented by the given row | 
-| Total time spent                       | The total time spent with countdown or mission execution in the scope of the entry represented by the given row     | 
-| Min duration                           | The shortest duration measured for a single countdown or mission execution in the scope of the entry                | 
-| Average duration                       | The average duration measured for countdown or mission executions in the scope of the entry                         | 
-| Max duration                           | The longest duration measured for a single countdown or mission execution in the scope of the entry                 | 
-| Success                                | The number of successful countdown or mission executions in the scope of the entry                                  | 
-| Failure                                | The number of failed countdown or mission executions in the scope of the entry                                      | 
-| Abort                                  | The number of aborted countdown or mission executions in the scope of the entry                                     | 
-| Suppressed                             | The number of countdown or mission executions in the scope of the entry when the abort was suppressed               |
-| Class post-processing totals           | The combined statistics of all of the class post-processing attempts captured                                       |
-| Test execution totals                  | The combined statistics of all test execution attempts captured                                                     |
-| Post-processing and execution together | The combined statistics of the class and test method level information                                              |
+### Execution overview
+
+This section becomes visible when the execution overview link is clicked in any of the events belonging to the class/feature displayed by the overview. Please see the different parts of the overview in the picture below:
+
+![Flight evaluation report - Execution overview](https://github.com/nagyesta/abort-mission/blob/wiki_assets/.github/assets/flight-evaluation-report/abort-mission-class-report-execution-overview-Execution-overview.png?raw=true)
+
+As seen on the picture above, the overview is focusing on exactly one class/feature. It can be closed using the relevant link in the top right corner of the section.
+
+Regarding the contents, it displays the name and statistics of the class/feature in total, and each method/scenario it contains, including the countdowns as well. Each of these have a name in the first valuable cell of the row. These cells are color-coded by the worst outcome of the unit they display. The results go from success (best), suppressed, aborted, to failure (worst). If the given unit has no matching run, the cell is left with the default/empty background.
+
+There is a brief header in the section containing execution time information like:
+
+- Start time - The start of the first execution related to the class/feature
+- End time - The end of the last execution related to the class/feature
+
+The following information are displayed for each unit:
+
+- Name
+- Count - Number of runs
+- Execution time - The total duration spent on the execution of the matching runs. If the execution is multi-threaded, then the value is the sum of the duration from each thread.
+- Min - The shortest duration measured for a single countdown or mission execution in the scope of the entry
+- Average - The average duration measured for countdown or mission executions in the scope of the entry
+- Max - The longest duration measured for a single countdown or mission execution in the scope of the entry
+- Success - The number of successful countdown or mission executions in the scope of the entry
+- Failure - The number of failed countdown or mission executions in the scope of the entry
+- Abort - The number of aborted countdown or mission executions in the scope of the entry
+- Suppressed - The number of countdown or mission executions in the scope of the entry when the abort was suppressed
+
+Additionally, each countdown/mission row contains additional information when expanded, such as:
+
+- Start time - The start of the first execution of a matching run
+- End time - The end of the last execution of a matching run
+- Relevant matchers - Lists all of the matchers which were used/matched during the execution of the test class/method it belongs to
 
 ## An example with the test data
 
