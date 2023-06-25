@@ -49,9 +49,7 @@ For example, you can use multiple named contexts if needed, this way, your tests
 
 #### Forks
 
-![Since v2.6.0](https://img.shields.io/badge/Since-2.6.0-blue)
-
-Forks became supported with `v2.6.0` of Abort-Mission. If you are using an older version, JVM forks will cause issues as it breaks the core of Abort-Mission, since we are simply storing data tied to static resources. If you want to use Abort-Mission, please consider using the latest version and benefit from the support provided by the `Strongback` components introduced. [See](https://github.com/nagyesta/abort-mission/wiki/Do-you-need-a-Strongback%3F)
+Forks are no longer supported by Abort-Mission. Unfortunately Strongback functionality (fork support) had to be removed as it was slow and hard to maintain.
 
 #### Reporting
 
