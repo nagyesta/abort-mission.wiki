@@ -16,9 +16,7 @@ Check out the brief description in the main repo
 * Mission Report
     * [Flight Evaluation Report](https://github.com/nagyesta/abort-mission/blob/main/mission-report/flight-evaluation-report/README.md)
 * Strongback
-    * [Strongback Base](https://github.com/nagyesta/abort-mission/blob/main/strongback/strongback-base/README.md)
-    * [Strongback H2 Supplier](https://github.com/nagyesta/abort-mission/blob/main/strongback/strongback-h2-supplier/README.md)
-    * [Strongback RMI Supplier](https://github.com/nagyesta/abort-mission/blob/main/strongback/strongback-rmi-supplier/README.md)
+    * Strongback functionality was removed as it was slow and hard to maintain.
 
 * Build tools
     * [Abort-Mission Gradle plugin](https://github.com/nagyesta/abort-mission-gradle-plugin/blob/main/README.md)
@@ -33,7 +31,6 @@ Check out the brief description in the main repo
 * [Test framework integration overview](https://github.com/nagyesta/abort-mission/wiki/Test-framework-integration-overview)
 * [Flight Evaluation Report explained](https://github.com/nagyesta/abort-mission/wiki/Flight-Evaluation-Report-explained)
 * [Parallel test execution and test isolation](https://github.com/nagyesta/abort-mission/wiki/Parallel-test-execution-and-test-isolation)
-  * [Do you need a Strongback?](https://github.com/nagyesta/abort-mission/wiki/Do-you-need-a-Strongback%3F)
 * [Motivations to abort failing tests](https://github.com/nagyesta/abort-mission/wiki/Motivations-to-abort-failing-tests)
 
 ## Case studies
