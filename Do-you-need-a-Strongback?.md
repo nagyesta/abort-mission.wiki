@@ -1,3 +1,12 @@
+# Warning!
+
+This content is obsolete, Strongback functionality was removed as it was slow and hard to maintain.
+
+
+***
+
+
+
 Great question! Maybe, it depends. I think we need to answer a different question first:
 
 ## Did you ever try to launch a Booster with a fork?
