@@ -32,30 +32,28 @@ I have made a single mistake in my configuration, this time on purpose 😃, the
 
 ## The results
 
-The below image shows the before/after comparison side-by-side just to show the obvious difference between the overall color changes, I will talk about the meaningful part below the diagram.
-
-![Yippe-Ki-JSON before/after comparison](https://github.com/nagyesta/abort-mission/raw/wiki_assets/.github/assets/yippee-ki-json-report-comparison.png)
-
-If we take a look at the summary parts only, we will see two things immediately: the number of failure/abort cases and the time spent on tests.
+The below images show the before/after comparison side-by-side just to show the obvious difference between the overall color changes, I will talk about the meaningful part below the diagrams.
 
 ### Before
 
-![Yippee-Ki-JSON inactive summary](https://github.com/nagyesta/abort-mission/raw/wiki_assets/.github/assets/yippee-ki-json-report-inactive_summary.png)
+![Yippe-Ki-JSON before](https://raw.githubusercontent.com/nagyesta/abort-mission/wiki_assets/.github/assets/flight-evaluation-report/YippeKiJSON_Failure_report.png)
 
 ### After
 
-![Yippee-Ki-JSON active summary](https://github.com/nagyesta/abort-mission/raw/wiki_assets/.github/assets/yippee-ki-json-report-active_summary.png)
+![Yippe-Ki-JSON after](https://raw.githubusercontent.com/nagyesta/abort-mission/wiki_assets/.github/assets/flight-evaluation-report/YippeKiJSON_Abort_report.png)
 
 ### Conclusion
 
-I think the results speak for themselves, we have aborted very efficiently, in `153 cases`, preventing `148 failures`. This difference reduced the time spent on test execution from `32s 706ms` to `5s 156ms`. This would be already impressive, but considering the fact, that the successful unit tests took some time too, we can even say that instead of spending `29s 404ms` on failing context load attempts, we have spent only `1s 762ms`.
+The above pictures offer only a small part of the story, yet it makes perfect sense that the execution where Abort-Mission could skip some of the tests completed faster. Just thinking about the enormous difference between ```1 minute 6 seconds``` and ```4 milliseconds```, even if it is the combined time from multiple parallel threads, it could make a significant difference.
+
+I think the results speak for themselves, we have aborted very efficiently, in `164 cases`, preventing `159 failures`. This difference reduced the time spent on test execution from `27 seconds 345 milliseconds` to `13 seconds 361 milliseconds`. This would be already impressive, but considering the fact, that the successful unit tests took some time too, we can even say that instead of spending `14 seconds` on failing context load attempts, we have simply skipped to the results.
 
 Of course there is a cost we paid for this. For example the 5 green tests we skipped as collateral damage. Even though, these could be probably addressed better if we spent a lot more time on fine-tuning the setup, the whole point was saving time and not spending it. At the end of the day, every developer needs to weigh up the pros and cons of a solution to find out what makes sense and what doesn't. This particular case is a win in my books.
 
 ## References
 
 - Full test reports
-  - [Report only](https://github.com/nagyesta/abort-mission/raw/wiki_assets/.github/assets/yippee-ki-json-report-inactive.png)
-  - [Abort armed](https://github.com/nagyesta/abort-mission/raw/wiki_assets/.github/assets/yippee-ki-json-report-active.png)
-- [The Yippee-Ki-JSON branch with the sabotaged context configuration](https://github.com/nagyesta/yippee-ki-json/tree/demo/abort-mission-benchmark)
+  - [Report only](https://github.com/nagyesta/abort-mission/blob/wiki_assets/.github/assets/flight-evaluation-report/Yippee-Ki-JSON%20Abort-Mission%20Flight%20Evaluation%20Report%20Demo%20-%20Report%20only.html)
+  - [Abort armed](https://github.com/nagyesta/abort-mission/blob/wiki_assets/.github/assets/flight-evaluation-report/Yippee-Ki-JSON%20Abort-Mission%20Flight%20Evaluation%20Report%20Demo%20-%20Armed.html)
+- [The Yippee-Ki-JSON branch with the sabotaged context configuration](https://github.com/nagyesta/yippee-ki-json/tree/demo/abort-mission-benchmark-v4)
 - More details about [Flight Evaluation Reports](https://github.com/nagyesta/abort-mission/wiki/Flight-Evaluation-Report-explained)
