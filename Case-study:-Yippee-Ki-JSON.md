@@ -44,9 +44,9 @@ The below images show the before/after comparison side-by-side just to show the 
 
 ### Conclusion
 
-The above pictures offer only a small part of the story, yet it makes perfect sense that the execution where Abort-Mission could skip some of the tests completed faster. Just thinking about the enormous difference between ```1 minute 6 seconds``` and ```4 milliseconds```, even if it is the combined time from multiple parallel threads, it could make a significant difference.
+The above pictures offer only a small part of the story, yet it makes perfect sense that the execution where Abort-Mission could skip some of the tests completed faster. Just thinking about the enormous difference between ```2 minute 22 seconds``` and ```8 milliseconds```, even if it is the combined time from multiple parallel threads, it could make a significant difference.
 
-I think the results speak for themselves, we have aborted very efficiently, in `164 cases`, preventing `159 failures`. This difference reduced the time spent on test execution from `27 seconds 345 milliseconds` to `13 seconds 361 milliseconds`. This would be already impressive, but considering the fact, that the successful unit tests took some time too, we can even say that instead of spending `14 seconds` on failing context load attempts, we have simply skipped to the results.
+I think the results speak for themselves, we have aborted very efficiently, in `164 cases`, preventing `159 failures`. This difference reduced the time spent on test execution from `27 seconds 790 milliseconds` to `18 seconds 523 milliseconds`. This would be already impressive, but considering the fact, that the successful unit tests took some time too, we can even say that instead of spending `9 seconds` (33% of original test execution) on failing context load attempts, we have simply skipped to the results.
 
 Of course there is a cost we paid for this. For example the 5 green tests we skipped as collateral damage. Even though, these could be probably addressed better if we spent a lot more time on fine-tuning the setup, the whole point was saving time and not spending it. At the end of the day, every developer needs to weigh up the pros and cons of a solution to find out what makes sense and what doesn't. This particular case is a win in my books.
 
