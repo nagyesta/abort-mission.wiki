@@ -34,6 +34,12 @@ The report can be split into smaller sections. Please see these on the following
 
 ![Flight evaluation report](https://github.com/nagyesta/abort-mission/blob/wiki_assets/.github/assets/flight-evaluation-report/abort-mission-class-report-execution-overview-Section-overview.png?raw=true)
 
+### Summary view
+
+![Flight evaluation report - Summary](https://github.com/nagyesta/abort-mission/blob/wiki_assets/.github/assets/flight-evaluation-report/abort-mission-class-report-execution-overview-Summary.png?raw=true)
+
+This section contains a quick summary of each test execution, showing how many test runs were observed with each outcome (Success, Failure, Abort, Suppression) as well as sharing time statistics about them. Please keep in mind, that these tests may be running on many threads, so the sum of their individual execution times can differ from the actual time we can observe when waiting for our tests.
+
 ### Filtering
 
 When filtering is active (i.e. filter rules were added using the filter inputs), a few rows appear right below the filter inputs. These indicate what the current filter criteria are and how they affect the rest of the report. This looks like the items on the picture below.
