@@ -31,3 +31,11 @@ As seen on the pictures above, the first run ended after 2 minutes of execution 
 The good news is, that Abort-Mission was able to prevent all failing test executions after the initial burn-in (4 failed tests). At the same time, it decided to abort in 48 cases where the execution would have succeeded. We could make this better if we used even more granular dependencies, indicating which test scenario is only using the minimal part of create or import, and which scenario is performing deep assertions as well. Unfortunately this would take a lot of time and effort, and we would probably never see the return on the investment. Also, this would simply tailor our mission outline (the configuration of Abort-Mission) to a lab-grown scenario and not a real mistake/issue.
 
 Despite the high number of false positive abort decisions, we have still seen some benefits. We didn't need to wait an additional 18 seconds (even while running the tests on 10 threads parallel) and the detailed error messages are still visible. Furthermore, looking at the reports, we can easily see, which functionality might be affected thanks to the detailed log and the filtering capabilities of the report.
+
+## References
+
+- Full test reports
+    - [Report only](https://github.com/nagyesta/abort-mission/blob/wiki_assets/.github/assets/flight-evaluation-report/Lowkey%20Vault%20Docker%20Abort-Mission%20Flight%20Evaluation%20Report%20-%20Report%20only.html)
+    - [Abort armed](https://github.com/nagyesta/abort-mission/blob/wiki_assets/.github/assets/flight-evaluation-report/Lowkey%20Vault%20Docker%20Abort-Mission%20Flight%20Evaluation%20Report%20-%20Armed.html)
+- [The Lowkey vault branch with the sabotaged code](https://github.com/nagyesta/lowkey-vault/tree/demo/abort-mission-benchmark-v4)
+More details about [Flight Evaluation Reports](https://github.com/nagyesta/abort-mission/wiki/Flight-Evaluation-Report-explained)
