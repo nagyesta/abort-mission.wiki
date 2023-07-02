@@ -32,13 +32,13 @@ I have made a single mistake in my configuration, this time on purpose 😃, the
 
 ## The results
 
-The below images show the before/after comparison side-by-side just to show the obvious difference between the overall color changes, I will talk about the meaningful part below the diagrams.
+The below images show the comparison side-by-side just to show the obvious difference between the overall color changes, I will talk about the meaningful part below the diagrams.
 
-### Before
+### Disarmed: Failures are only counted
 
 ![Yippe-Ki-JSON before](https://raw.githubusercontent.com/nagyesta/abort-mission/wiki_assets/.github/assets/flight-evaluation-report/YippeKiJSON_Failure_report.png)
 
-### After
+### Armed: Abort decisions allowed
 
 ![Yippe-Ki-JSON after](https://raw.githubusercontent.com/nagyesta/abort-mission/wiki_assets/.github/assets/flight-evaluation-report/YippeKiJSON_Abort_report.png)
 
