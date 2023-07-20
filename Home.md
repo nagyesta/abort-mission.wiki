@@ -22,6 +22,10 @@ Check out the brief description in the main repo
     * [Abort-Mission Gradle plugin](https://github.com/nagyesta/abort-mission-gradle-plugin/blob/main/README.md)
     * [Abort-Mission Maven plugin](https://github.com/nagyesta/abort-mission-maven-plugin/blob/main/README.md)
 
+### Examples
+
+* [Abort-Mission Examples](https://github.com/nagyesta/abort-mission-examples)
+
 ## Deep dive topics
 
 * [Configuration strategies and their consequences](https://github.com/nagyesta/abort-mission/wiki/Configuration-strategies-and-their-consequences)
@@ -32,10 +36,6 @@ Check out the brief description in the main repo
 * [Flight Evaluation Report explained](https://github.com/nagyesta/abort-mission/wiki/Flight-Evaluation-Report-explained)
 * [Parallel test execution and test isolation](https://github.com/nagyesta/abort-mission/wiki/Parallel-test-execution-and-test-isolation)
 * [Motivations to abort failing tests](https://github.com/nagyesta/abort-mission/wiki/Motivations-to-abort-failing-tests)
-
-## Examples
-
-* [Abort-Mission Examples](https://github.com/nagyesta/abort-mission-examples)
 
 ## Case studies
 
