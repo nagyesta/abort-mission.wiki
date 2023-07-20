@@ -33,6 +33,10 @@ Check out the brief description in the main repo
 * [Parallel test execution and test isolation](https://github.com/nagyesta/abort-mission/wiki/Parallel-test-execution-and-test-isolation)
 * [Motivations to abort failing tests](https://github.com/nagyesta/abort-mission/wiki/Motivations-to-abort-failing-tests)
 
+## Examples
+
+* [Abort-Mission Examples](https://github.com/nagyesta/abort-mission-examples)
+
 ## Case studies
 
 * [Yippee-Ki-JSON](https://github.com/nagyesta/abort-mission/wiki/Case-study:-Yippee-Ki-JSON)
